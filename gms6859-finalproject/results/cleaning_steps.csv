@@ -1,0 +1,6 @@
+step,rows_removed,rows_left
+raw data,0,886
+missing stud_h or mbi_ex,0,886
+duplicate id,0,886
+stud_h outside 0-168,0,886
+mbi_ex outside 5-30,0,886

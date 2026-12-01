@@ -1,0 +1,10 @@
+Measure,Value
+Slope for stud_h (points per hour),0.061
+95% CI for slope,0.040 to 0.083
+p-value,2.5e-08
+Pearson's r,0.186
+Training R-squared,0.026
+Test R-squared,0.065
+Test RMSE (points),5.16
+Baseline RMSE (points),5.34
+5-fold CV mean RMSE (points),5.17
